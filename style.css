@@ -2,46 +2,45 @@
    1. RÉINITIALISATION
    ========================= */
 :root {
-    --background: #f5f5f5;
-    --surface: #ffffff;
-    --text: #222222;
-    --text-light: #666666;
-    --border: #dddddd;
+  --background: #f5f5f5;
+  --surface: #ffffff;
+  --text: #222222;
+  --text-light: #666666;
+  --border: #dddddd;
 
-    --accent: #c8b6ff;
+  --accent: #c8b6ff;
 
-    --pastel-blue: #bde0fe;
-    --pastel-pink: #ffc8dd;
-    --pastel-yellow: #fff1b6;
+  --pastel-blue: #bde0fe;
+  --pastel-pink: #ffc8dd;
+  --pastel-yellow: #fff1b6;
 
-    --max-width: 1200px;
+  --max-width: 1200px;
 
-    --spacing-small: 10px;
-    --spacing-medium: 20px;
-    --spacing-large: 60px;
+  --spacing-small: 10px;
+  --spacing-medium: 20px;
+  --spacing-large: 60px;
 
-    --font-main: "Manrope", sans-serif;
+  --font-main: "Manrope", sans-serif;
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-
 
 /* =========================
    2. STYLE GÉNÉRAL
    ========================= */
 
 body {
-    position: relative;
-    z-index: 0;
+  position: relative;
+  z-index: 0;
 
-    font-family: "Manrope", sans-serif;
-    background-color: var(--background);
-    color: var(--text);
-    line-height: 1.6;
+  font-family: "Manrope", sans-serif;
+  background-color: var(--background);
+  color: var(--text);
+  line-height: 1.6;
 }
 
 /* =========================
@@ -51,8 +50,8 @@ body {
 h1,
 h2,
 h3 {
-    font-weight: 700;
-    letter-spacing: -0.03em;
+  font-weight: 700;
+  letter-spacing: -0.03em;
 }
 
 /* =========================
@@ -60,393 +59,384 @@ h3 {
    ========================= */
 
 header {
-    padding: 25px 5%;
+  padding: 25px 5%;
 
-    background-color: var(--surface);
-    border-bottom: 1px solid var(--border);
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
 }
 
 nav {
-    max-width: var(--max-width);
-    margin: 0 auto;
+  max-width: var(--max-width);
+  margin: 0 auto;
 
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 nav a {
-    color: var(--text);
-    text-decoration: none;
+  color: var(--text);
+  text-decoration: none;
 }
-
 
 /* LOGO */
 
 .logo {
-    font-size: 1.1rem;
-    font-weight: 700;
-    letter-spacing: -0.03em;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
 
-    transition: opacity 0.2s ease;
+  transition: opacity 0.2s ease;
 }
 
 .logo:hover {
-    opacity: 0.6;
+  opacity: 0.6;
 }
 
 /* LIENS */
 
 .nav-links {
-    display: flex;
-    gap: 30px;
+  display: flex;
+  gap: 30px;
 }
 
 .nav-links a {
-    font-size: 0.9rem;
-    font-weight: 500;
+  font-size: 0.9rem;
+  font-weight: 500;
 
-    color: var(--text-light);
+  color: var(--text-light);
 
-    transition: color 0.2s ease;
+  transition: color 0.2s ease;
 }
-
 
 /* SURVOL */
 
 .nav-links a:hover {
-    color: var(--text);
+  color: var(--text);
 }
-
 
 /* PAGE ACTUELLE */
 
 .nav-links .active {
-    position: relative;
+  position: relative;
 
-    color: var(--text);
+  color: var(--text);
 }
 
 .nav-links .active::after {
-    content: "";
+  content: "";
 
-    position: absolute;
+  position: absolute;
 
-    left: 0;
-    right: 0;
-    bottom: -7px;
+  left: 0;
+  right: 0;
+  bottom: -7px;
 
-    height: 2px;
+  height: 2px;
 
-    background-color: var(--accent);
+  background-color: var(--accent);
 }
-
 
 /* =========================
    4. PRÉSENTATION
    ========================= */
 
 .hero {
-    max-width: var(--max-width);
+  max-width: var(--max-width);
 
-    margin: 0 auto;
+  margin: 0 auto;
 
-    padding: 120px 5% 100px;
+  padding: 120px 5% 100px;
 
-    text-align: left;
+  text-align: left;
 }
 
 .hero h1 {
-    max-width: 900px;
+  max-width: 900px;
 
-    font-size: clamp(3.5rem, 9vw, 8rem);
-    line-height: 0.9;
+  font-size: clamp(3.5rem, 9vw, 8rem);
+  line-height: 0.9;
 
-    margin-bottom: 35px;
+  margin-bottom: 35px;
 }
 
 .hero-label {
-    margin-bottom: 20px;
+  margin-bottom: 20px;
 
-    font-size: 0.75rem;
-    font-weight: 600;
+  font-size: 0.75rem;
+  font-weight: 600;
 
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
 
-    color: var(--text-light);
+  color: var(--text-light);
 }
 
 .hero-description {
-    max-width: 550px;
+  max-width: 550px;
 
-    font-size: 1.05rem;
-    line-height: 1.7;
+  font-size: 1.05rem;
+  line-height: 1.7;
 
-    color: var(--text-light);
+  color: var(--text-light);
 }
 
 .hero-button {
-    display: inline-block;
+  display: inline-block;
 
-    margin-top: 30px;
-    padding: 12px 22px;
+  margin-top: 30px;
+  padding: 12px 22px;
 
-    background-color: var(--text);
-    color: var(--surface);
+  background-color: var(--text);
+  color: var(--surface);
 
-    border: 1px solid var(--text);
-    border-radius: 6px;
+  border: 1px solid var(--text);
+  border-radius: 6px;
 
-    font-size: 0.9rem;
-    font-weight: 600;
+  font-size: 0.9rem;
+  font-weight: 600;
 
-    text-decoration: none;
+  text-decoration: none;
 
-    transition:
-        background-color 0.2s ease,
-        color 0.2s ease,
-        transform 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .hero-button:hover {
-    background-color: transparent;
-    color: var(--text);
+  background-color: transparent;
+  color: var(--text);
 
-    transform: translateY(-2px);
+  transform: translateY(-2px);
 }
 
 .hero p {
-    max-width: 600px;
-    margin: 0 auto;
+  max-width: 600px;
+  margin: 0 auto;
 }
-
 
 /* =========================
    5. PORTFOLIO
    ========================= */
 
 .portfolio {
-    max-width: var(--max-width);
+  max-width: var(--max-width);
 
-    margin: 0 auto;
+  margin: 0 auto;
 
-    padding: 60px 5% 100px;
+  padding: 60px 5% 100px;
 }
 
 .portfolio h2 {
-    margin-bottom: 40px;
+  margin-bottom: 40px;
 
-    font-size: clamp(2rem, 4vw, 3rem);
-    line-height: 1;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1;
 }
 
 .portfolio h2::after {
-    content: "";
+  content: "";
 
-    display: block;
+  display: block;
 
-    width: 50px;
-    height: 3px;
+  width: 50px;
+  height: 3px;
 
-    margin-top: 15px;
+  margin-top: 15px;
 
-    background-color: var(--accent);
+  background-color: var(--accent);
 }
-
 
 /* =========================
    6. GALERIE
    ========================= */
 
 .gallery {
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
 
-    max-width: var(--max-width);
-    margin: 0 auto;
+  max-width: var(--max-width);
+  margin: 0 auto;
 }
-
 
 /* =========================
    7. PROJETS
    ========================= */
 
 .project {
-    display: grid;
-    grid-template-columns: 1.5fr 1fr;
-    gap: 50px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 50px;
 
-    padding: 30px;
+  padding: 30px;
 
-    width: 100%;
-    min-width: 0;
+  width: 100%;
+  min-width: 0;
 
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
 
-    animation: project-appear 0.6s ease both;
+  animation: project-appear 0.6s ease both;
 
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease,
-        border-color 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
 
-    color: inherit;
-    text-decoration: none;
+  color: inherit;
+  text-decoration: none;
 }
 
 @keyframes project-appear {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
 
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .project:nth-child(even) {
-    grid-template-columns: 1fr 1.5fr;
+  grid-template-columns: 1fr 1.5fr;
 }
 
 .project:nth-child(even) .project-image {
-    order: 2;
+  order: 2;
 }
 
 .project:nth-child(even) .project-info {
-    order: 1;
+  order: 1;
 }
 
 .project:nth-child(2) {
-    animation-delay: 0.1s;
+  animation-delay: 0.1s;
 }
 
 .project:nth-child(3) {
-    animation-delay: 0.2s;
+  animation-delay: 0.2s;
 }
 
 .project:nth-child(4) {
-    animation-delay: 0.3s;
+  animation-delay: 0.3s;
 }
 
 .project:hover {
-    transform: translateY(-4px);
+  transform: translateY(-4px);
 
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
 
-    border-color: var(--accent);
+  border-color: var(--accent);
 }
 
 .project-image {
-    min-height: 350px;
+  min-height: 350px;
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 
-    overflow: hidden;
+  overflow: hidden;
 
-    background-color: #f7f5f8;
+  background-color: #f7f5f8;
 
-    border-radius: 10px;
+  border-radius: 10px;
 }
 
 .project-image img {
-    width: 100%;
-    height: 100%;
+  width: 100%;
+  height: 100%;
 
-    object-fit: contain;
+  object-fit: contain;
 
-    display: block;
+  display: block;
 
-    transition: transform 0.4s ease;
+  transition: transform 0.4s ease;
 }
 
 .project:hover .project-image img {
-    transform: scale(1.02);
+  transform: scale(1.02);
 }
 
 .project-info {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .project-category {
-    margin-bottom: 12px;
+  margin-bottom: 12px;
 
-    font-size: 0.75rem;
-    font-weight: 600;
+  font-size: 0.75rem;
+  font-weight: 600;
 
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
 
-    color: var(--text-light);
+  color: var(--text-light);
 }
 
 .project-info h3 {
-    margin-bottom: 18px;
+  margin-bottom: 18px;
 
-    font-size: clamp(1.8rem, 3vw, 2.5rem);
-    line-height: 1.1;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  line-height: 1.1;
 
-    transition: color 0.2s ease;
+  transition: color 0.2s ease;
 }
 
 .project:hover .project-info h3 {
-    color: var(--accent);
+  color: var(--accent);
 }
 
 .project-description {
-    max-width: 450px;
+  max-width: 450px;
 
-    color: var(--text-light);
+  color: var(--text-light);
 
-    font-size: 0.95rem;
-    line-height: 1.7;
+  font-size: 0.95rem;
+  line-height: 1.7;
 }
-
 
 /* =========================
    8. FOOTER
    ========================= */
 
 footer {
-    max-width: var(--max-width);
+  max-width: var(--max-width);
 
-    margin: 40px auto 0;
-    padding: 30px 5%;
+  margin: 40px auto 0;
+  padding: 30px 5%;
 
-    border-top: 1px solid var(--border);
+  border-top: 1px solid var(--border);
 
-    text-align: center;
+  text-align: center;
 
-    color: var(--text-light);
+  color: var(--text-light);
 
-    font-size: 0.8rem;
+  font-size: 0.8rem;
 }
 
-
 body::before {
-    content: "";
+  content: "";
 
-    position: fixed;
-    inset: 0;
+  position: fixed;
+  inset: 0;
 
-    pointer-events: none;
+  pointer-events: none;
 
-    z-index: -1;
+  z-index: -1;
 
-    opacity: 0.12;
+  opacity: 0.12;
 
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.2' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.2' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
 
-    background-size: 80px 80px;
+  background-size: 80px 80px;
 }
 
 /* =========================
@@ -454,256 +444,248 @@ body::before {
    ========================= */
 
 @media (max-width: 768px) {
+  .project {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    border-radius: 12px;
+  }
 
-    .project {
-        grid-template-columns: 1fr;
-        padding: 20px;
-        border-radius: 12px;
-    }
-
-    .project-info {
+  .project-info {
     min-width: 0;
-    }
+  }
 
-    .hero {
+  .hero {
     padding-top: 80px;
     padding-bottom: 70px;
-    }
+  }
 
-    .hero h1 {
+  .hero h1 {
     font-size: 3.5rem;
-    }
+  }
 
-    .cv-intro {
-        padding-top: 60px;
-    }
+  .cv-intro {
+    padding-top: 60px;
+  }
 
-    .cv-intro h1 {
-        font-size: 2.5rem;
-    }
+  .cv-intro h1 {
+    font-size: 2.5rem;
+  }
 
-    .cv-container {
-        padding-bottom: 50px;
-    }
+  .cv-container {
+    padding-bottom: 50px;
+  }
 
-    .cv-image {
-        padding: 10px;
-    }
+  .cv-image {
+    padding: 10px;
+  }
 
-    .project:nth-child(even) {
+  .project:nth-child(even) {
     grid-template-columns: 1fr;
-    }
+  }
 
-    .project:nth-child(even) .project-image {
+  .project:nth-child(even) .project-image {
     order: 1;
-    }
+  }
 
-    .project:nth-child(even) .project-info {
+  .project:nth-child(even) .project-info {
     order: 2;
-    }
+  }
 
-    .project-image {
+  .project-image {
     min-height: 250px;
     max-height: 450px;
     max-width: 100%;
-    }
+  }
 
-    .hero-button {
+  .hero-button {
     margin-top: 25px;
-    }
+  }
 
-    .cv-download {
+  .cv-download {
     margin-top: 20px;
-    }
+  }
 
-    @media (prefers-reduced-motion: reduce) {
-
+  @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
     *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
 
-        scroll-behavior: auto !important;
+      scroll-behavior: auto !important;
 
-        transition-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
     }
+  }
 
-    }
-
-    .project-header {
+  .project-header {
     padding-top: 70px;
     padding-bottom: 50px;
-    }
+  }
 
-    .project-header h1 {
+  .project-header h1 {
     font-size: 3.5rem;
-    }
+  }
 
-    .project-main-image {
+  .project-main-image {
     padding: 10px;
     margin-bottom: 50px;
-    }
+  }
 
-    .project-text {
+  .project-text {
     grid-template-columns: 1fr;
     gap: 40px;
-    }
+  }
 
-    .project-meta {
+  .project-meta {
     gap: 25px;
-    }
+  }
 
-    .project-gallery {
+  .project-gallery {
     grid-template-columns: 1fr;
     gap: 20px;
 
     margin-bottom: 50px;
-    }
+  }
 
-    .document-grid {
+  .document-grid {
     grid-template-columns: 1fr;
-    }
+  }
 
-    .document-preview {
+  .document-preview {
     height: 450px;
-    }
+  }
 
-    .document-info {
+  .document-info {
     padding: 20px;
-    }
+  }
 
-    .document-grid {
+  .document-grid {
     grid-template-columns: 1fr;
-    }
+  }
 
-    .document-preview {
+  .document-preview {
     height: auto;
-    }
+  }
 
-    .document-info {
+  .document-info {
     padding: 20px;
-    }
+  }
 
-    .project-brandbook {
+  .project-brandbook {
     padding: 25px;
-    }
+  }
 
-    .brandbook-info h2 {
+  .brandbook-info h2 {
     font-size: 1.7rem;
-    }
+  }
 
-    /* =========================
+  /* =========================
    PROJET 2 — MOBILE
    ========================= */
 
-    @media (max-width: 768px) {
-
+  @media (max-width: 768px) {
     /* Les 3 mockups passent sur une seule colonne */
     .colhybrid-gallery {
-        grid-template-columns: 1fr;
+      grid-template-columns: 1fr;
     }
 
     /* À propos du projet + Le concept */
     .project-text {
-        grid-template-columns: 1fr;
-        gap: 40px;
+      grid-template-columns: 1fr;
+      gap: 40px;
     }
 
     /* Charte graphique */
     .project-pdf {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 10px;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
     }
 
     .project-pdf .cv-download {
-        margin-top: 0;
+      margin-top: 0;
     }
-    }
+  }
 }
 
 /* =========================
    CV CSS
    ========================= */
 
-
 .cv-intro {
-    max-width: var(--max-width);
+  max-width: var(--max-width);
 
-    margin: 0 auto;
+  margin: 0 auto;
 
-    padding: 100px 5% 60px;
+  padding: 100px 5% 60px;
 }
 
 .cv-intro h1 {
-    font-size: clamp(2.5rem, 5vw, 4.5rem);
-    line-height: 1;
-    margin-bottom: 25px;
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 1;
+  margin-bottom: 25px;
 }
 
 .cv-intro p {
-    max-width: 600px;
+  max-width: 600px;
 
-    color: var(--text-light);
+  color: var(--text-light);
 }
-
 
 .cv-container {
-    max-width: var(--max-width);
+  max-width: var(--max-width);
 
-    margin: 0 auto;
+  margin: 0 auto;
 
-    padding: 0 5% 80px;
+  padding: 0 5% 80px;
 }
-
 
 .cv-image {
-    background-color: var(--surface);
+  background-color: var(--surface);
 
-    border: 1px solid var(--border);
+  border: 1px solid var(--border);
 
-    padding: 25px;
+  padding: 25px;
 
-    overflow: hidden;
+  overflow: hidden;
 }
 
-
 .cv-image img {
-    width: 100%;
-    height: auto;
+  width: 100%;
+  height: auto;
 
-    display: block;
+  display: block;
 }
 
 .cv-download {
-    display: inline-block;
+  display: inline-block;
 
-    margin-top: 25px;
-    padding: 12px 22px;
+  margin-top: 25px;
+  padding: 12px 22px;
 
-    background-color: var(--text);
-    color: var(--surface);
+  background-color: var(--text);
+  color: var(--surface);
 
-    border: 1px solid var(--text);
-    border-radius: 6px;
+  border: 1px solid var(--text);
+  border-radius: 6px;
 
-    font-size: 0.9rem;
-    font-weight: 600;
+  font-size: 0.9rem;
+  font-weight: 600;
 
-    text-decoration: none;
+  text-decoration: none;
 
-    transition:
-        background-color 0.2s ease,
-        color 0.2s ease,
-        transform 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .cv-download:hover {
-    background-color: transparent;
-    color: var(--text);
+  background-color: transparent;
+  color: var(--text);
 
-    transform: translateY(-2px);
+  transform: translateY(-2px);
 }
 
 /* =========================
@@ -711,539 +693,534 @@ body::before {
    ========================= */
 
 .project-header {
-    max-width: var(--max-width);
+  max-width: var(--max-width);
 
-    margin: 0 auto;
+  margin: 0 auto;
 
-    padding: 100px 5% 60px;
+  padding: 100px 5% 60px;
 }
 
 .project-header h1 {
-    margin-bottom: 30px;
+  margin-bottom: 30px;
 
-    font-size: clamp(3rem, 7vw, 6rem);
-    line-height: 0.95;
+  font-size: clamp(3rem, 7vw, 6rem);
+  line-height: 0.95;
 }
 
 .project-introduction {
-    max-width: 600px;
+  max-width: 600px;
 
-    color: var(--text-light);
+  color: var(--text-light);
 
-    font-size: 1.05rem;
-    line-height: 1.7;
+  font-size: 1.05rem;
+  line-height: 1.7;
 }
-
 
 .project-content {
-    max-width: var(--max-width);
+  max-width: var(--max-width);
 
-    margin: 0 auto;
+  margin: 0 auto;
 
-    padding: 0 5% 100px;
+  padding: 0 5% 100px;
 }
-
 
 .project-main-image {
-    width: 100%;
+  width: 100%;
 
-    margin-bottom: 70px;
+  margin-bottom: 70px;
 
-    padding: 30px;
+  padding: 30px;
 
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
 
-    overflow: hidden;
+  overflow: hidden;
 }
-
 
 .project-main-image img {
-    width: 100%;
-    height: auto;
+  width: 100%;
+  height: auto;
 
-    display: block;
+  display: block;
 }
-
 
 .project-text {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
 
-    gap: 80px;
+  gap: 80px;
 
-    max-width: 900px;
+  max-width: 900px;
 }
-
 
 .project-text h2 {
-    margin-bottom: 20px;
+  margin-bottom: 20px;
 
-    font-size: 1.5rem;
+  font-size: 1.5rem;
 }
 
-
 .project-text p {
-    color: var(--text-light);
+  color: var(--text-light);
 
-    line-height: 1.8;
+  line-height: 1.8;
 }
 
 .back-link {
-    display: inline-block;
+  display: inline-block;
 
-    margin-bottom: 50px;
+  margin-bottom: 50px;
 
-    color: var(--text-light);
+  color: var(--text-light);
 
-    font-size: 0.85rem;
-    font-weight: 500;
+  font-size: 0.85rem;
+  font-weight: 500;
 
-    text-decoration: none;
+  text-decoration: none;
 
-    transition:
-        color 0.2s ease,
-        transform 0.2s ease;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .back-link:hover {
-    color: var(--text);
+  color: var(--text);
 
-    transform: translateX(-4px);
+  transform: translateX(-4px);
 }
 
 .project-tools {
-    display: flex;
+  display: flex;
 
-    flex-wrap: wrap;
+  flex-wrap: wrap;
 
-    gap: 10px;
+  gap: 10px;
 }
 
 .project-tools span {
-    padding: 7px 12px;
+  padding: 7px 12px;
 
-    border: 1px solid var(--border);
-    border-radius: 6px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
 
-    background-color: var(--surface);
+  background-color: var(--surface);
 
-    font-size: 0.8rem;
-    font-weight: 500;
+  font-size: 0.8rem;
+  font-weight: 500;
 
-    color: var(--text-light);
+  color: var(--text-light);
 }
 
 .project-meta {
-    display: flex;
+  display: flex;
 
-    flex-wrap: wrap;
+  flex-wrap: wrap;
 
-    gap: 40px;
+  gap: 40px;
 
-    margin-top: 40px;
-    padding-top: 25px;
+  margin-top: 40px;
+  padding-top: 25px;
 
-    border-top: 1px solid var(--border);
+  border-top: 1px solid var(--border);
 }
 
 .project-meta div {
-    display: flex;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
 
-    gap: 4px;
+  gap: 4px;
 }
 
 .project-meta span {
-    font-size: 0.7rem;
-    font-weight: 600;
+  font-size: 0.7rem;
+  font-weight: 600;
 
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
 
-    color: var(--text-light);
+  color: var(--text-light);
 }
 
 .project-meta strong {
-    font-size: 0.9rem;
-    font-weight: 600;
+  font-size: 0.9rem;
+  font-weight: 600;
 }
 
 .project-gallery {
-    display: grid;
+  display: grid;
 
-    grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
 
-    gap: 30px;
+  gap: 30px;
 
-    margin-bottom: 70px;
+  margin-bottom: 70px;
 }
 
 .project-gallery img {
-    width: 100%;
-    height: auto;
+  width: 100%;
+  height: auto;
 
-    display: block;
+  display: block;
 
-    border-radius: 10px;
+  border-radius: 10px;
 
-    transition: transform 0.3s ease;
+  transition: transform 0.3s ease;
 }
 
 .project-gallery img:hover {
-    transform: scale(1.01);
+  transform: scale(1.01);
 }
 
 .project-brief {
-    max-width: 800px;
+  max-width: 800px;
 
-    margin-bottom: 60px;
-    padding: 25px 30px;
+  margin-bottom: 60px;
+  padding: 25px 30px;
 
-    background-color: var(--surface);
-    border-left: 3px solid var(--accent);
+  background-color: var(--surface);
+  border-left: 3px solid var(--accent);
 
-    border-radius: 0 10px 10px 0;
+  border-radius: 0 10px 10px 0;
 }
 
 .project-brief p:last-child {
-    color: var(--text-light);
-    line-height: 1.7;
+  color: var(--text-light);
+  line-height: 1.7;
 }
 
 .project-pdf {
-    display: flex;
+  display: flex;
 
-    justify-content: space-between;
-    align-items: center;
+  justify-content: space-between;
+  align-items: center;
 
-    gap: 40px;
+  gap: 40px;
 
-    margin-top: 70px;
-    padding: 35px;
+  margin-top: 70px;
+  padding: 35px;
 
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
 }
 
 .project-pdf h2 {
-    margin-bottom: 10px;
+  margin-bottom: 10px;
 }
 
 .project-pdf p {
-    max-width: 600px;
+  max-width: 600px;
 }
 
 .colhybrid-gallery {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 
-    margin-top: -40px;
+  margin-top: -40px;
 }
 
 .project-gallery-item {
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 10px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
 
-    overflow: hidden;
+  overflow: hidden;
 }
 
 .project-gallery-item img {
-    width: 100%;
-    height: auto;
+  width: 100%;
+  height: auto;
 
-    object-fit: contain;
-    display: block;
+  object-fit: contain;
+  display: block;
 
-    transition: transform 0.3s ease;
+  transition: transform 0.3s ease;
 }
 
 .project-gallery-item:hover img {
-    transform: scale(1.02);
+  transform: scale(1.02);
 }
 
 .project-banner {
-    width: 100%;
-    margin-bottom: 30px;
-    padding: 20px;
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    overflow: hidden;
+  width: 100%;
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
 }
 
 .project-banner img {
-    width: 100%;
-    height: auto;
-    display: block;
+  width: 100%;
+  height: auto;
+  display: block;
 }
-
 
 /* =========================
    LIGHTBOX
    ========================= */
 
 .lightbox {
-    position: fixed;
-    inset: 0;
+  position: fixed;
+  inset: 0;
 
-    z-index: 1000;
+  z-index: 1000;
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 
-    padding: 40px;
+  padding: 40px;
 
-    background-color: rgba(0, 0, 0, 0.9);
+  background-color: rgba(0, 0, 0, 0.9);
 
-    opacity: 0;
-    visibility: hidden;
+  opacity: 0;
+  visibility: hidden;
 
-    transition:
-        opacity 0.25s ease,
-        visibility 0.25s ease;
+  transition:
+    opacity 0.25s ease,
+    visibility 0.25s ease;
 }
 
 .lightbox.active {
-    opacity: 1;
-    visibility: visible;
+  opacity: 1;
+  visibility: visible;
 }
 
 .lightbox-content {
-    max-width: 95vw;
-    max-height: 90vh;
+  max-width: 95vw;
+  max-height: 90vh;
 
-    width: auto;
-    height: auto;
+  width: auto;
+  height: auto;
 
-    object-fit: contain;
+  object-fit: contain;
 
-    border-radius: 8px;
+  border-radius: 8px;
 
-    transform: scale(0.95);
+  transform: scale(0.95);
 
-    transition: transform 0.25s ease;
+  transition: transform 0.25s ease;
 }
 
 .lightbox.active .lightbox-content {
-    transform: scale(1);
+  transform: scale(1);
 }
 
 .lightbox-close {
-    position: absolute;
+  position: absolute;
 
-    top: 20px;
-    right: 30px;
+  top: 20px;
+  right: 30px;
 
-    background: none;
-    border: none;
+  background: none;
+  border: none;
 
-    color: white;
+  color: white;
 
-    font-family: inherit;
-    font-size: 2.5rem;
-    font-weight: 300;
+  font-family: inherit;
+  font-size: 2.5rem;
+  font-weight: 300;
 
-    line-height: 1;
+  line-height: 1;
 
-    cursor: pointer;
+  cursor: pointer;
 
-    transition: opacity 0.2s ease;
+  transition: opacity 0.2s ease;
 }
 
 .lightbox-close:hover {
-    opacity: 0.6;
+  opacity: 0.6;
 }
 
 .lightbox-image {
-    cursor: zoom-in;
+  cursor: zoom-in;
 }
 
 /* Bibliothèque d'affiches */
 
 .poster-library {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    min-height: 550px;
-    margin-bottom: 70px;
-    overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 900px;
+  margin-inline: auto;
+  min-height: 550px;
+  margin-bottom: 70px;
+  overflow: hidden;
 }
 
 .poster-carousel {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    height: 500px;
-    perspective: 1200px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 500px;
+  perspective: 1200px;
 }
 
 .poster {
-    position: absolute;
-    width: 280px;
-    height: 400px;
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
-    transition:
-        transform 0.5s ease,
-        opacity 0.5s ease,
-        z-index 0.5s ease;
+  position: absolute;
+  width: 280px;
+  height: 400px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.5s ease,
+    opacity 0.5s ease,
+    z-index 0.5s ease;
 }
 
 .poster img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 /* Affiche centrale */
 
 .poster-center {
-    transform: translateX(0) scale(1);
-    z-index: 3;
-    opacity: 1;
+  transform: translateX(0) scale(1);
+  z-index: 3;
+  opacity: 1;
 }
 
 /* Affiche de gauche */
 
 .poster-left {
-    transform: translateX(-260px) scale(0.82) rotateY(12deg);
-    z-index: 2;
-    opacity: 0.65;
+  transform: translateX(-260px) scale(0.82) rotateY(12deg);
+  z-index: 2;
+  opacity: 0.65;
 }
 
 /* Affiche de droite */
 
 .poster-right {
-    transform: translateX(260px) scale(0.82) rotateY(-12deg);
-    z-index: 2;
-    opacity: 0.65;
+  transform: translateX(260px) scale(0.82) rotateY(-12deg);
+  z-index: 2;
+  opacity: 0.65;
 }
 
 /* Affiches supplémentaires */
 
 .poster-hidden {
-    transform: translateX(500px) scale(0.7);
-    z-index: 1;
-    opacity: 0;
+  transform: translateX(500px) scale(0.7);
+  z-index: 1;
+  opacity: 0;
 }
 
 /* Boutons */
 
 .poster-arrow {
-    position: absolute;
-    top: 50%;
-    z-index: 10;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 45px;
-    height: 45px;
-    border: 1px solid var(--border);
-    border-radius: 50%;
-    background-color: var(--surface);
-    color: var(--text);
-    font-family: inherit;
-    font-size: 1.2rem;
-    cursor: pointer;
-    transform: translateY(-50%);
-    transition:
-        background-color 0.2s ease,
-        color 0.2s ease,
-        transform 0.2s ease;
+  position: absolute;
+  top: 50%;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background-color: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .poster-arrow:hover {
-    background-color: var(--text);
-    color: var(--surface);
-    transform: translateY(-50%) scale(1.05);
+  background-color: var(--text);
+  color: var(--surface);
+  transform: translateY(-50%) scale(1.05);
 }
 
 .poster-arrow-left {
-    left: 20px;
+  left: 20px;
 }
 
 .poster-arrow-right {
-    right: 20px;
+  right: 20px;
 }
 
 /* Informations sous la bibliothèque */
 
 .poster-info {
-    max-width: 700px;
-    margin: 0 auto;
-    padding-top: 10px;
+  max-width: 700px;
+  margin: 0 auto;
+  padding-top: 10px;
 }
 
 .poster-info h2 {
-    margin-bottom: 15px;
-    font-size: clamp(1.8rem, 3vw, 2.5rem);
+  margin-bottom: 15px;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
 }
 
 .poster-info p:last-child {
-    color: var(--text-light);
-    line-height: 1.7;
+  color: var(--text-light);
+  line-height: 1.7;
 }
 
 /* Navigation du lightbox */
 
 .lightbox-arrow {
-    position: absolute;
-    top: 50%;
-    z-index: 1001;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 50px;
-    height: 50px;
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    border-radius: 50%;
-    background-color: rgba(255, 255, 255, 0.08);
-    color: white;
-    font-family: inherit;
-    font-size: 1.4rem;
-    cursor: pointer;
-    transform: translateY(-50%);
-    transition:
-        background-color 0.2s ease,
-        transform 0.2s ease;
+  position: absolute;
+  top: 50%;
+  z-index: 1001;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-family: inherit;
+  font-size: 1.4rem;
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .lightbox-arrow:hover {
-    background-color: rgba(255, 255, 255, 0.18);
-    transform: translateY(-50%) scale(1.05);
+  background-color: rgba(255, 255, 255, 0.18);
+  transform: translateY(-50%) scale(1.05);
 }
 
 .lightbox-arrow-left {
-    left: 30px;
+  left: 30px;
 }
 
 .lightbox-arrow-right {
-    right: 30px;
+  right: 30px;
 }
 
 .lightbox-counter {
-    position: absolute;
-    bottom: 25px;
-    left: 50%;
-    z-index: 1001;
-    color: white;
-    font-size: 0.8rem;
-    font-weight: 500;
-    letter-spacing: 0.08em;
-    transform: translateX(-50%);
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  z-index: 1001;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  transform: translateX(-50%);
 }
 
 /* =========================
@@ -1251,351 +1228,349 @@ body::before {
    ========================= */
 
 .project-documents {
-    margin-top: 90px;
+  margin-top: 90px;
 }
 
 .project-documents > h2 {
-    margin-bottom: 35px;
-    font-size: clamp(2rem, 4vw, 3rem);
-    line-height: 1;
+  margin-bottom: 35px;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1;
 }
 
 .document-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-    align-items: start;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: start;
 }
 
 .document-card {
-    display: flex;
-    flex-direction: column;
-    min-width: 0;
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    overflow: hidden;
-    color: inherit;
-    text-decoration: none;
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease,
-        border-color 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .document-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
-    border-color: var(--accent);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+  border-color: var(--accent);
 }
 
 .document-preview {
-    width: 100%;
-    overflow: hidden;
-    background-color: #f7f5f8;
-    border-bottom: 1px solid var(--border);
+  width: 100%;
+  overflow: hidden;
+  background-color: #f7f5f8;
+  border-bottom: 1px solid var(--border);
 }
 
 .document-preview img {
-    width: 100%;
-    height: auto;
-    display: block;
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .document-info {
-    padding: 25px 30px 30px;
+  padding: 25px 30px 30px;
 }
 
 .document-info .project-category {
-    margin-bottom: 10px;
+  margin-bottom: 10px;
 }
 
 .document-info h3 {
-    margin-bottom: 12px;
-    font-size: 1.5rem;
-    line-height: 1.2;
+  margin-bottom: 12px;
+  font-size: 1.5rem;
+  line-height: 1.2;
 }
 
 .document-info p:last-child {
-    color: var(--text-light);
-    font-size: 0.9rem;
-    line-height: 1.7;
+  color: var(--text-light);
+  font-size: 0.9rem;
+  line-height: 1.7;
 }
 
 .project-brandbook {
-    margin-top: 50px;
-    padding: 35px;
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
+  margin-top: 50px;
+  padding: 35px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
 }
 
 .brandbook-info {
-    max-width: 700px;
+  max-width: 700px;
 }
 
 .brandbook-info h2 {
-    margin-bottom: 15px;
-    font-size: 2rem;
+  margin-bottom: 15px;
+  font-size: 2rem;
 }
 
 .brandbook-info p:not(.project-category) {
-    margin-bottom: 25px;
-    color: var(--text-light);
-    line-height: 1.7;
+  margin-bottom: 25px;
+  color: var(--text-light);
+  line-height: 1.7;
 }
 
 .project-featured-image {
-    width: 100%;
-    margin-bottom: 90px;
-    padding: 40px;
-    background-color: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    overflow: hidden;
+  width: 100%;
+  margin-bottom: 90px;
+  padding: 40px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
 }
 
 .project-featured-image img {
-    width: 100%;
-    height: auto;
-    display: block;
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .document-card {
-    align-self: start;
+  align-self: start;
 }
 
 .project-4-double-page {
-    grid-column: 1 / -1;
+  grid-column: 1 / -1;
 }
 
 .project-5-cover {
-    grid-column: 1 / -1;
-    width: 60%;
-    justify-self: center;
+  grid-column: 1 / -1;
+  width: 60%;
+  justify-self: center;
 }
 
 .project-5-double-page {
-    grid-column: 1 / -1;
+  grid-column: 1 / -1;
 }
-
-
 
 /* Correction hauteur des mockups */
 .colhybrid-gallery {
-    align-items: start;
+  align-items: start;
 }
 
 .colhybrid-gallery .project-gallery-item {
-    align-self: start;
+  align-self: start;
 }
 
 /* Centrer le 3e mockup */
 .colhybrid-gallery .project-gallery-item:nth-child(3) {
-    justify-self: center;
+  justify-self: center;
 }
 
 /* PROJET 2 — À PROPOS + CONCEPT MOBILE */
 
 @media (max-width: 768px) {
-    .project-text {
-        display: grid;
-        grid-template-columns: 1fr !important;
-        gap: 40px;
-        margin-bottom: 40px;
-    }
+  .project-text {
+    display: grid;
+    grid-template-columns: 1fr !important;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
 }
 
 /* PROJET 3 — SUPPORTS DE COMMUNICATION MOBILE */
 
 @media (max-width: 768px) {
-    .document-grid {
-        grid-template-columns: 1fr;
-    }
+  .document-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .cv-intro p + p {
-    margin-top: 20px;
+  margin-top: 20px;
 }
 
 @media (max-width: 768px) {
-    .cv-intro p + p {
-        margin-top: 20px;
-    }
+  .cv-intro p + p {
+    margin-top: 20px;
+  }
 }
 
 /* LIGHTBOX DU CV */
 
 .cv-lightbox-trigger {
-    cursor: zoom-in;
+  cursor: zoom-in;
 }
 
 .cv-lightbox {
-    position: fixed;
-    inset: 0;
-    z-index: 1000;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 40px;
-    background-color: rgba(0, 0, 0, 0.85);
-    opacity: 0;
-    visibility: hidden;
-    transition:
-        opacity 0.25s ease,
-        visibility 0.25s ease;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background-color: rgba(0, 0, 0, 0.85);
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.25s ease,
+    visibility 0.25s ease;
 }
 
 .cv-lightbox.active {
-    opacity: 1;
-    visibility: visible;
+  opacity: 1;
+  visibility: visible;
 }
 
 .cv-lightbox-image {
-    max-width: 95%;
-    max-height: 95vh;
-    width: auto;
-    height: auto;
-    object-fit: contain;
+  max-width: 95%;
+  max-height: 95vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
 }
 
 .cv-lightbox-close {
-    position: absolute;
-    top: 20px;
-    right: 30px;
-    width: 45px;
-    height: 45px;
-    border: none;
-    background: transparent;
-    color: white;
-    font-size: 2.5rem;
-    line-height: 1;
-    cursor: pointer;
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  width: 45px;
+  height: 45px;
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 2.5rem;
+  line-height: 1;
+  cursor: pointer;
 }
 
 /* LIGHTBOX DES PROJETS */
 
 .project-lightbox {
-    position: fixed;
-    inset: 0;
-    z-index: 1000;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 40px;
-    background-color: rgba(0, 0, 0, 0.85);
-    opacity: 0;
-    visibility: hidden;
-    transition:
-        opacity 0.25s ease,
-        visibility 0.25s ease;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background-color: rgba(0, 0, 0, 0.85);
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.25s ease,
+    visibility 0.25s ease;
 }
 
 .project-lightbox.active {
-    opacity: 1;
-    visibility: visible;
+  opacity: 1;
+  visibility: visible;
 }
 
 .project-lightbox-image {
-    max-width: 95%;
-    max-height: 95vh;
-    width: auto;
-    height: auto;
-    object-fit: contain;
+  max-width: 95%;
+  max-height: 95vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
 }
 
 .project-lightbox-close {
-    position: absolute;
-    top: 20px;
-    right: 30px;
-    width: 45px;
-    height: 45px;
-    border: none;
-    background: transparent;
-    color: white;
-    font-size: 2.5rem;
-    line-height: 1;
-    cursor: pointer;
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  width: 45px;
+  height: 45px;
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 2.5rem;
+  line-height: 1;
+  cursor: pointer;
 }
 
 /* ===== Projet 7 : paragraphe d'intro du portfolio ===== */
 .portfolio-intro {
-    max-width: none;
-    margin: 0 0 40px;
+  max-width: none;
+  margin: 0 0 40px;
 }
 
 /* ===== Visionneuse de portfolio (pages en PNG) ===== */
 .pdf-viewer {
-    margin-bottom: 48px;
+  margin-bottom: 48px;
 }
 
 .pdf-viewer-stage {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
 }
 
 .pdf-viewer-page {
-    display: block;
-    flex: 1;
-    min-width: 0;
-    max-width: 900px;
-    max-height: 70vh;
-    object-fit: contain;
-    border-radius: 8px;
-    cursor: zoom-in;
+  display: block;
+  flex: 1;
+  min-width: 0;
+  max-width: 900px;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: 8px;
+  cursor: zoom-in;
 }
 
 .pdf-viewer-arrow {
-    flex-shrink: 0;
-    width: 48px;
-    height: 48px;
-    border: 1px solid rgba(128, 128, 128, 0.4);
-    border-radius: 50%;
-    background: transparent;
-    color: inherit;
-    font-size: 1.2rem;
-    cursor: pointer;
-    transition: background 0.2s ease;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
 }
 
 .pdf-viewer-arrow:hover {
-    background: rgba(128, 128, 128, 0.2);
+  background: rgba(128, 128, 128, 0.2);
 }
 
 .pdf-viewer-counter {
-    margin-top: 16px;
-    text-align: center;
-    font-size: 0.9rem;
-    opacity: 0.7;
+  margin-top: 16px;
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.7;
 }
 
 @media (max-width: 600px) {
-    .pdf-viewer-arrow {
-        width: 38px;
-        height: 38px;
-    }
+  .pdf-viewer-arrow {
+    width: 38px;
+    height: 38px;
+  }
 }
 
 /* ===== Projet 8 : recto / verso côte à côte ===== */
 .flyer-pair {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
-    margin-bottom: 48px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-bottom: 48px;
 }
 
 .flyer-pair img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border-radius: 8px;
-    cursor: zoom-in;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  cursor: zoom-in;
 }
 
 @media (max-width: 600px) {
-    .flyer-pair {
-        grid-template-columns: 1fr;
-    }
+  .flyer-pair {
+    grid-template-columns: 1fr;
+  }
 }
