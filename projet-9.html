@@ -1,82 +1,208 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Silvino Tony | Flyer serrurerie</title>
+    <title>Projets vidéo — Silvino Tony</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
 
-    <link rel="stylesheet" href="css/root.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/pagesprojets.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header id="main-header">
-        <p>Portfolio</p>
 
+<body>
+
+    <header>
         <nav>
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="cv.html">CV</a></li>
-                <li><a href="projets.html">Projets</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a href="https://www.univ-littoral.fr/" target="_blank" rel="noopener noreferrer">ULCO</a></li>
-            </ul>
+            <a href="index.html" class="logo">Silvino Tony</a>
+
+            <div class="nav-links">
+                <a href="index.html">Portfolio</a>
+                <a href="cv.html">CV</a>
+            </div>
         </nav>
     </header>
 
-        <main>
+    <main>
 
-        <!-- Présentation du projet -->
         <section class="project-header">
-            <a href="projets.html" class="back-link">← Retour aux projets</a>
 
-            <p class="project-category">Projet scolaire</p>
-            <h1>Flyer serrurerie</h1>
+            <a href="index.html" class="back-link">← Retour au portfolio</a>
+
+            <p class="project-category">Projets vidéo</p>
+
+            <h1>Projets vidéo</h1>
 
             <p class="project-introduction">
-                Création d'une identité visuelle sous forme de flyer
-                pour une entreprise de serrurerie. Projet fictif réalisé
-                dans un cadre scolaire.
+                Une sélection de projets vidéo réalisés dans le cadre de ma
+                formation. Chaque projet est présenté avec sa vidéo principale
+                et son making of, pour montrer à la fois le résultat final et
+                la démarche de création.
             </p>
 
-            <ul class="project-meta">
-                <li class="card">Type : Identité visuelle &amp; mise en page</li>
-                <li class="card">Contexte : Projet scolaire fictif</li>
-                <li class="card">Logiciels : InDesign · Photoshop · Illustrator</li>
-            </ul>
+            <div class="project-meta">
+
+                <div>
+                    <span>Type</span>
+                    <strong>Réalisation vidéo</strong>
+                </div>
+
+                <div>
+                    <span>Contexte</span>
+                    <strong>Projets scolaires</strong>
+                </div>
+
+                <div>
+                    <span>Logiciels</span>
+                    <strong>[À compléter]</strong>
+                </div>
+
+            </div>
+
         </section>
 
-        <!-- Mockup -->
-        <figure class="project-featured-image">
-            <img src="images/projet-8/Projet_8_1.png" alt="Mockup du flyer de la serrurerie">
-            <figcaption>Mockup du flyer de la serrurerie</figcaption>
-        </figure>
+        <section class="project-content">
 
-        <!-- Recto / verso -->
-        <ul class="flyer-pair">
-            <li>
-                <figure>
-                    <img src="images/projet-8/Projet_8_2.png" alt="Flyer serrurerie, recto">
-                    <figcaption>Recto</figcaption>
-                </figure>
-            </li>
-            <li>
-                <figure>
-                    <img src="images/projet-8/Projet_8_3.png" alt="Flyer serrurerie, verso">
-                    <figcaption>Verso</figcaption>
-                </figure>
-            </li>
-        </ul>
+            <!-- ===== Projet vidéo 1 ===== -->
+            <div class="video-project">
+
+                <div class="video-project-text">
+                    <p class="project-category">Projet 1</p>
+
+                    <h2>Campagne de communication pour une fleuriste</h2>
+
+                    <p>
+                        [À compléter : le brief, le client fictif ou réel,
+                        l'objectif de la campagne, la cible.]
+                    </p>
+
+                    <p>
+                        [À compléter : ton rôle (écriture, tournage, montage…),
+                        les choix de réalisation, les difficultés rencontrées.]
+                    </p>
+                </div>
+
+                <div class="video-grid">
+
+                    <div class="video-card">
+                        <div class="video-frame">
+                            <iframe
+                                src="https://www.youtube-nocookie.com/embed/ID_VIDEO_FLEURISTE"
+                                title="Campagne de communication pour une fleuriste"
+                                loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+
+                        <div class="video-info">
+                            <p class="project-category">Vidéo principale</p>
+                            <h3>La campagne</h3>
+                            <p>Le résultat final de la campagne de communication.</p>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-frame">
+                            <iframe
+                                src="https://www.youtube-nocookie.com/embed/ID_MAKING_OF_FLEURISTE"
+                                title="Making of — Campagne de communication pour une fleuriste"
+                                loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+
+                        <div class="video-info">
+                            <p class="project-category">Making of</p>
+                            <h3>Les coulisses</h3>
+                            <p>Retour sur le tournage et la fabrication de la campagne.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ===== Projet vidéo 2 ===== -->
+            <div class="video-project">
+
+                <div class="video-project-text">
+                    <p class="project-category">Projet 2</p>
+
+                    <h2>Comment fonctionne une caméra ?</h2>
+
+                    <p>
+                        [À compléter : le brief. L'objectif était d'expliquer le
+                        fonctionnement d'une caméra à une enfant de 10 ans.]
+                    </p>
+
+                    <p>
+                        [À compléter : les choix pédagogiques, le ton, le
+                        format (animation, tournage, voix off…).]
+                    </p>
+                </div>
+
+                <div class="video-grid">
+
+                    <div class="video-card">
+                        <div class="video-frame">
+                            <iframe
+                                src="https://www.youtube-nocookie.com/embed/ID_VIDEO_CAMERA"
+                                title="Comment fonctionne une caméra (pour une enfant de 10 ans)"
+                                loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+
+                        <div class="video-info">
+                            <p class="project-category">Vidéo principale</p>
+                            <h3>Comment fonctionne une caméra ?</h3>
+                            <p>La vidéo explicative à destination d'une enfant de 10 ans.</p>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-frame">
+                            <iframe
+                                src="https://www.youtube-nocookie.com/embed/ID_MAKING_OF_CAMERA"
+                                title="Making of — Comment fonctionne une caméra"
+                                loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+
+                        <div class="video-info">
+                            <p class="project-category">Making of</p>
+                            <h3>Les coulisses</h3>
+                            <p>Retour sur la fabrication de la vidéo.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
 
     </main>
 
     <footer>
         <p>© 2026 — Silvino Tony — Senro Studio</p>
     </footer>
-    
+
 </body>
 </html>
