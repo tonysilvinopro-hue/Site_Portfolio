@@ -1790,3 +1790,10 @@ body::before {
         padding-bottom: 50px;
     }
 }
+
+/* Vidéos verticales (Shorts / format Instagram) */
+.video-frame-vertical {
+    aspect-ratio: 9 / 16;
+    max-width: 360px;
+    margin: 0 auto;
+}
